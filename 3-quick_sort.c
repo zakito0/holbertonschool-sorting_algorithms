@@ -14,7 +14,7 @@ void swap_ints(int *array, size_t size, int *a, int *b)
 	if (*a != *b)
 	{
 	temp = *a;
-	*a = *b ;
+	*a = *b;
 	*b = temp;
 	print_array(array, size);
 	}
